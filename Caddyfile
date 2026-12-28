@@ -19,3 +19,9 @@ trailpeñasagra.com {
 www.trailpeñasagra.com {
     redir https://trailpeñasagra.com{uri} permanent
 }
+
+# San Silvestre Purriega (~/carrerasansilvestre): su contenedor tiene esta dirección fija en la red webnet.
+sansilvestre.trailpeñasagra.com {
+    encode zstd gzip
+    reverse_proxy 172.20.0.20:3000
+}
